@@ -1,15 +1,15 @@
 Welcome to the Mealy wiki!
 
 # Mealy
-***
+
 Mealy is a simple app that allows user to plan out and prepare their meals in advance.
 
 # How to install and run
-***
+
 WIP
 
 # Testing
-***
+
 WIP
 
 # Team
