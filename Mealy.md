@@ -1,1 +1,0 @@
-A simple app that allows users to plan out their meals in advance.
