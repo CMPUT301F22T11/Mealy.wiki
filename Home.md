@@ -8,6 +8,9 @@ Mealy is a simple app that allows user to plan out and prepare their meals in ad
 
 WIP
 
+# CRC Cards
+[CRC Cards](https://github.com/CMPUT301F22T11/Mealy/blob/main/doc/CRC%20Cards%20Final%20One.png)
+
 # Testing
 
 WIP
