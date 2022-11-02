@@ -11,6 +11,9 @@ WIP
 # CRC Cards
 [CRC Cards](https://github.com/CMPUT301F22T11/Mealy/blob/main/doc/CRC%20Cards%20Final%20One.png)
 
+# UML Diagram
+[UML](https://drive.google.com/file/d/18vjgZCZahpykDWrvJoKK9sIpRzyvKSoj/view?usp=sharing)
+
 # Testing
 
 WIP
