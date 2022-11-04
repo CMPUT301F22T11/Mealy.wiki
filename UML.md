@@ -1,4 +1,2 @@
-# UML Diagram
-[UML](https://drive.google.com/file/d/18vjgZCZahpykDWrvJoKK9sIpRzyvKSoj/view?usp=sharing)
+[UML](https://github.com/CMPUT301F22T11/Mealy/blob/main/doc/UML%20Mealy.png)
 
-WIP
