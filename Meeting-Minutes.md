@@ -84,3 +84,9 @@ Don't forget Javadoc, Do it as you code
 - Realistic data
 - UML for whole app (can be changed, just need to exist), covers all entity classes, fragments should consistent
 - Do meeting minutes every (today, tomorrow, friday)
+
+## November 3, 2022
+- Started working on JUnit for test cases
+- Making sure everyone is following JavaDocs for comments
+- UML is completed and on the Wiki
+- Started merging everything onto the main branch
