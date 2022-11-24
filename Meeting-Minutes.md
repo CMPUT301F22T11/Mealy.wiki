@@ -92,8 +92,16 @@ Don't forget Javadoc, Do it as you code
 - Started merging everything onto the main branch
 
 ## November 23, 2022
-Members not present: None
-Reviewed the comments from the half-way checkpoint. Our score was 8.33/15
+- Members not present: None
+- Reviewed the comments from the half-way checkpoint. Our score was 8.33/15
+- Some user stories not tested (i.e. sorting).
+- removeRecipeIngredients fails: View is null and can therefore not be clicked...at com.example.mealy.RecipeIngredientTest.removeRecipeIngredients(line 248)
+- The following are comments on the UML Diagram:
+Your UML class diagram is detailed. Classes and associations are mostly easy to follow. Overall, everything is nicely arranged and looks very clean. However, some classes contain trivial attributes and methods that are unnecessary for grading. For example, UI widgets like buttons, and initialization methods take up a lot of space. Removing them could allow grading much easier. The way you show a class is-a fragment (or a DialogFragment) is incorrect. Either add a class DiaglogFragment and use an arrow to show inheritance or don't use anything at all. Having a self-association with the label 'fragment' is wrong. I don't understand the composition between Recipe Comparator classes with RecipeList. How is it a composition? On the other hand, the IngredientList simply uses them, which seems correct to me. But I don't like the way you show it. You cannot put a box around classes and use one association. Again, you cannot group classes using a square and use a single association. 
+Please use the correct types. For example, RecipeIngredientList should have an ArrayList of RecipeIngredient object. Not a single variable. Your code has the correct type, but the UML is not. The same comment applies to the Recipe class as well.
+Why is that RecipeIngredient and Ingredient different? Should not some properties can be inherited from the Ingredient? You are losing OO aspects in your design.I cannot find RecipeClickFragment and RecipeViewFragment in the code base. Even if they are there, how come they are aggregated to an ArrayAdapter (RecipeList)? ArrayAdapter is responsible for getting a list of items and displaying them in a ListView (or something similar). Fragments are inflated from an Activity. Maybe your fragment should have aggregated with some sort of Activity.
+\n\n
+The following are presentation notes:
 - Demo ability
 - Polished
 - Clear and coherent
@@ -111,9 +119,3 @@ Reviewed the comments from the half-way checkpoint. Our score was 8.33/15
 - Eye contact, rarely consulting or reading notes
 - Involves the audience
 - Good and concise responses to questions"
-- Some user stories not tested (i.e. sorting).
-- removeRecipeIngredients fails: View is null and can therefore not be clicked...at com.example.mealy.RecipeIngredientTest.removeRecipeIngredients(line 248)
-- The following are comments on the UML Diagram:
-Your UML class diagram is detailed. Classes and associations are mostly easy to follow. Overall, everything is nicely arranged and looks very clean. However, some classes contain trivial attributes and methods that are unnecessary for grading. For example, UI widgets like buttons, and initialization methods take up a lot of space. Removing them could allow grading much easier. The way you show a class is-a fragment (or a DialogFragment) is incorrect. Either add a class DiaglogFragment and use an arrow to show inheritance or don't use anything at all. Having a self-association with the label 'fragment' is wrong. I don't understand the composition between Recipe Comparator classes with RecipeList. How is it a composition? On the other hand, the IngredientList simply uses them, which seems correct to me. But I don't like the way you show it. You cannot put a box around classes and use one association. Again, you cannot group classes using a square and use a single association. 
-Please use the correct types. For example, RecipeIngredientList should have an ArrayList of RecipeIngredient object. Not a single variable. Your code has the correct type, but the UML is not. The same comment applies to the Recipe class as well.
-Why is that RecipeIngredient and Ingredient different? Should not some properties can be inherited from the Ingredient? You are losing OO aspects in your design.I cannot find RecipeClickFragment and RecipeViewFragment in the code base. Even if they are there, how come they are aggregated to an ArrayAdapter (RecipeList)? ArrayAdapter is responsible for getting a list of items and displaying them in a ListView (or something similar). Fragments are inflated from an Activity. Maybe your fragment should have aggregated with some sort of Activity.
