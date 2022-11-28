@@ -6,7 +6,7 @@ Mealy is a simple app that allows user to plan out and prepare their meals in ad
 
 # How to install and run
 
-WIP
+Make a copy of the repository and run in android studio
 
 # CRC Cards
 [CRC Cards](https://github.com/CMPUT301F22T11/Mealy/blob/main/doc/CRC%20Cards%20Version%202%2011-04-2022.png)
