@@ -41,7 +41,7 @@ Listed in order of priority
 
 Don't forget Javadoc, Do it as you code
 
-### User Stories Planned:
+###User Stories Planned:
 > US 01.01.01
 > As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. 
 
