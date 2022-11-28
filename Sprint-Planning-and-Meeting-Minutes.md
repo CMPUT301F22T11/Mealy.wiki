@@ -42,20 +42,20 @@ Listed in order of priority
 Don't forget Javadoc, Do it as you code
 
 ### User Stories Planned:
-US 01.01.01
-As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. \n
-US 01.05.01
-As a meal planner, I want to see a list of my ingredients.
-US 01.06.01
-As a meal planner, I want to sort the list of ingredients by description, best before date, location, and ingredient category.
-US 02.01.01
-As a meal planner, I want to add a recipe, with title, preparation time, number of servings, recipe category, comments, photograph, and list of ingredients.
-US 02.02.01
-As a meal planner, I want to add an ingredient to a recipe, with a brief description, amount, unit, and ingredient category.
-US 02.07.01
-As a meal planner, I want to see a list of my recipes.
-US 02.08.01
-As a meal planner, I want to sort the list of recipes by title, preparation time, number of servings, or recipe category.
+> US 01.01.01
+> As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. 
+> US 01.05.01
+> As a meal planner, I want to see a list of my ingredients.
+> US 01.06.01
+> As a meal planner, I want to sort the list of ingredients by description, best before date, location, and ingredient category.
+> US 02.01.01
+> As a meal planner, I want to add a recipe, with title, preparation time, number of servings, recipe category, comments, photograph, and list of ingredients.
+> US 02.02.01
+> As a meal planner, I want to add an ingredient to a recipe, with a brief description, amount, unit, and ingredient category.
+> US 02.07.01
+> As a meal planner, I want to see a list of my recipes.
+> US 02.08.01
+> As a meal planner, I want to sort the list of recipes by title, preparation time, number of servings, or recipe category.
 
 ***
 
@@ -84,20 +84,20 @@ Same as previous week
 
 - No ingredients present in case there are no ingredients in the homescreen.
 ###User stories:
-US 01.02.01
-As a meal planner, I want to view an ingredient and its details.
-US 01.03.01
-As a meal planner, I want to edit the details of an ingredient.
-US 01.04.01
-As a meal planner, I want to delete an ingredient.
-US 02.03.01
-As a meal planner, I want to delete an ingredient from a recipe.
-US 02.04.01
-As a meal planner, I want to view a recipe and its details.
-US 02.05.01
-As a meal planner, I want to edit the details of a recipe, including the ingredients.
-US 02.06.01
-As a meal planner, I want to delete a recipe.
+> US 01.02.01
+> As a meal planner, I want to view an ingredient and its details.
+> US 01.03.01
+> As a meal planner, I want to edit the details of an ingredient.
+> US 01.04.01
+> As a meal planner, I want to delete an ingredient.
+> US 02.03.01
+> As a meal planner, I want to delete an ingredient from a recipe.
+> US 02.04.01
+> As a meal planner, I want to view a recipe and its details.
+> US 02.05.01
+> As a meal planner, I want to edit the details of a recipe, including the ingredients.
+> US 02.06.01
+> As a meal planner, I want to delete a recipe.
 
 ***
 
@@ -127,7 +127,7 @@ As a meal planner, I want to delete a recipe.
 - UML for whole app (can be changed, just need to exist), covers all entity classes, fragments should consistent
 - Do meeting minutes every (today, tomorrow, friday)
 ###User Stories:
-US 01* and 02* completed
+> US 01* and 02* completed
 
 ***
 
@@ -138,7 +138,7 @@ US 01* and 02* completed
 - UML is completed and on the Wiki
 - Started merging everything onto the main branch
 User Stories:
-US 01* and 02* completed
+> US 01* and 02* completed
 
 ***
 
@@ -190,13 +190,13 @@ The following are presentation notes:
 - Involves the audience
 - Good and concise responses to questions"
 ###User Stories:
-US 03.02.01
-As a meal planner, I want to scale my recipes to adjust the number of servings for the meal plan.
-US 04.03.01
-As a meal planner, I want to sort the shopping list of ingredients by description or  category.
-US 04.04.01
-As a meal planner, I want to note that I have picked up an ingredient on the shopping list.
-US 04.05.01
-As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit.
+`US 03.02.01`
+`As a meal planner, I want to scale my recipes to adjust the number of servings for the meal plan.`
+`US 04.03.01`
+`As a meal planner, I want to sort the shopping list of ingredients by description or  category.`
+`US 04.04.01`
+`As a meal planner, I want to note that I have picked up an ingredient on the shopping list.`
+`US 04.05.01`
+`As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit.`
 
 ***
