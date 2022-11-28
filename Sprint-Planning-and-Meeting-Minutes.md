@@ -41,7 +41,7 @@ Listed in order of priority
 
 Don't forget Javadoc, Do it as you code
 
-###User Stories Planned:
+### User Stories Planned:
 > US 01.01.01
 > As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. 
 
@@ -89,7 +89,8 @@ Same as previous week
 - Add shadows behind elements
 
 - No ingredients present in case there are no ingredients in the homescreen.
-###User stories:
+
+### User stories:
 > US 01.02.01
 > As a meal planner, I want to view an ingredient and its details.
 
@@ -138,7 +139,8 @@ Same as previous week
 - Realistic data
 - UML for whole app (can be changed, just need to exist), covers all entity classes, fragments should consistent
 - Do meeting minutes every (today, tomorrow, friday)
-###User Stories:
+
+### User Stories:
 > US 01* and 02* completed
 
 ***
@@ -149,7 +151,8 @@ Same as previous week
 - Making sure everyone is following JavaDocs for comments
 - UML is completed and on the Wiki
 - Started merging everything onto the main branch
-User Stories:
+
+### User Stories:
 > US 01* and 02* completed
 
 ***
@@ -163,7 +166,8 @@ User Stories:
 ## November 16, 2022
 - Members not present: Jakob Lau (sick)
 - Demo and reviewed the comments from the half-way checkpoint. Our score was 8.33/15
-###User Stories:
+
+### User Stories:
 > US 03.01.01
 > As a meal planner, I want to make a meal plan, for several upcoming days of meals, based on choosing from my recipes or individually from my ingredient storage.
 
@@ -203,7 +207,8 @@ The following are presentation notes:
 - Eye contact, rarely consulting or reading notes
 - Involves the audience
 - Good and concise responses to questions"
-###User Stories:
+
+### User Stories:
 > US 03.02.01
 > As a meal planner, I want to scale my recipes to adjust the number of servings for the meal plan.
 
