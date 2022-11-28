@@ -190,13 +190,19 @@ The following are presentation notes:
 - Involves the audience
 - Good and concise responses to questions"
 ###User Stories:
-`US 03.02.01`
-`As a meal planner, I want to scale my recipes to adjust the number of servings for the meal plan.`
-`US 04.03.01`
-`As a meal planner, I want to sort the shopping list of ingredients by description or  category.`
-`US 04.04.01`
-`As a meal planner, I want to note that I have picked up an ingredient on the shopping list.`
-`US 04.05.01`
-`As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit.`
+> US 03.02.01
+> As a meal planner, I want to scale my recipes to adjust the number of servings for the meal plan.
+
+> US 04.03.01
+> As a meal planner, I want to sort the shopping list of ingredients by description or  category.
+
+> US 04.04.01
+> As a meal planner, I want to note that I have picked up an ingredient on the shopping list.
+
+> US 04.05.01
+> As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit.
+
+***
+
 
 ***
