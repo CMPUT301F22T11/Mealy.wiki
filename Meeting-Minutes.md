@@ -1,4 +1,5 @@
 ## October 12, 2022
+- Members not present: None
 Backlog:
 - Each story is numbered, tracked, risk level
 - Each story has acceptance criteria, summary of what it looks like
@@ -22,6 +23,7 @@ CRC cards:
 ***
 
 ## October 13, 2022
+- Members not present: None
 - Work on the CRC cards
 - Work on the Figma
 - Update the Github
@@ -29,6 +31,7 @@ CRC cards:
 ***
 
 ## October 19, 2022
+- Members not present: None
 Listed in order of priority
 
 1. Database
@@ -41,11 +44,15 @@ Don't forget Javadoc, Do it as you code
 ***
 
 ## October 24, 2022
+- Members not present: None
+
 - Don't push requests to main that contain non-working code
 
 ***
 
 ## October 26, 2022
+- Members not present: None
+
 - Don’t Hardcode the size/ position/ width/ height of elements.
 
 - Assign weight to elements
@@ -62,11 +69,13 @@ Don't forget Javadoc, Do it as you code
 ***
 
 ## October 31, 2022
+- Members not present: None
 - Progress update on where everyone is and what everyone has done
 
 ***
 
 ## November 2, 2022
+- Members not present: None
 - CRC cards: add stuff for entity classes (not just UI)
 - recipe responsibility should not remove stuff, that should be of recipe controller (controller should remove edit) 
 - all entity classes should have a controller to create edit and delete (NOT display)
@@ -86,14 +95,22 @@ Don't forget Javadoc, Do it as you code
 - Do meeting minutes every (today, tomorrow, friday)
 
 ## November 3, 2022
+- Members not present: None
 - Started working on JUnit for test cases
 - Making sure everyone is following JavaDocs for comments
 - UML is completed and on the Wiki
 - Started merging everything onto the main branch
 
+## November 6, 2022
+- Members not present: None
+- No week will be done over reading week
+
+## November 16, 2022
+- Members not present: Jakob Lau (sick)
+- Demo and reviewed the comments from the half-way checkpoint. Our score was 8.33/15
+
 ## November 23, 2022
 - Members not present: None
-- Reviewed the comments from the half-way checkpoint. Our score was 8.33/15
 - Some user stories not tested (i.e. sorting).
 - removeRecipeIngredients fails: View is null and can therefore not be clicked...at com.example.mealy.RecipeIngredientTest.removeRecipeIngredients(line 248)
 - The following are comments on the UML Diagram:
