@@ -43,7 +43,7 @@ Don't forget Javadoc, Do it as you code
 
 ### User Stories Planned:
 US 01.01.01
-As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category.
+As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. \n
 US 01.05.01
 As a meal planner, I want to see a list of my ingredients.
 US 01.06.01
